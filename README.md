@@ -12,8 +12,8 @@ It's purely a passion project, created for the fun of solving puzzles.
 
 This repository is organized into two branches, reflecting the two stars available for each Advent of Code puzzle:
 
-- **`first_star`** ⭐ — Contains my solutions to the first part of each day's puzzle and serves as the default branch.
-- **`second_star`** ⭐⭐ — Contains my solutions to the second part, including any modifications, extensions, or complete rewrites needed to tackle the additional challenges.
+- **`first_star`** ⭐ - Contains my solutions to the first part of each day's puzzle and serves as the default branch.
+- **`second_star`** ⭐⭐ - Contains my solutions to the second part, including any modifications, extensions, or complete rewrites needed to tackle the additional challenges.
 
 This separation is intended to preserve the progression between both parts, making it easier to follow my thought process and see how my solutions evolve.
 
